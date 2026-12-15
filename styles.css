@@ -964,3 +964,20 @@ a:hover {
   line-height: 1.5;
   margin: 0 0 0.75rem;
 }
+
+.contact-mail {
+  margin: 1.75rem 0 0;
+  font-size: clamp(24px, 3.5vw, 40px);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.contact-mail a {
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.contact-mail a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
