@@ -1,181 +1,288 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" class="no-js">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Maël Aumont - Portfolio</title>
-    <link rel="stylesheet" href="index.css">
-    <script src="index.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Maël Aumont-Roinac · Développeur web</title>
+  <meta name="description" content="Portfolio de Maël Aumont-Roinac, étudiant en BTS SIO option SLAM et développeur web : expériences, projets et compétences.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Maël Aumont-Roinac · Développeur web">
+  <meta property="og:description" content="Expériences, projets et compétences en développement web.">
+  <meta property="og:image" content="https://mael992.github.io/portfolio/img/hero.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="img/hero.jpg" media="(min-width: 961px)">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.remove("no-js");</script>
+  <script src="main.js" defer></script>
 </head>
 <body>
 
-<!-- ===================== -->
-<!-- NAVIGATION -->
-<!-- ===================== -->
-<nav>
-    <ul>
-        <li><a href="tableau.html">Tableau</a></li>
-        <li><a href="veille.html">Veille</a></li>
-    </ul>
-</nav>
+<a class="skip-link" href="#main">Aller au contenu</a>
 
-<!-- ===================== -->
-<!-- HERO -->
-<!-- ===================== -->
-<header class="hero">
-    <div class="hero-content">
-        <h1>Maël Aumont</h1>
-
-        <div class="hero-buttons">
-            <a href="CV.pdf" download class="btn-cv">Télécharger mon CV</a>
-
-            <a href="https://github.com/mael992" target="_blank" class="btn-github">
-                <img src="https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png" alt="GitHub">
-                GitHub
-            </a>
-        </div>
-    </div>
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a class="nav-brand" href="#top">Maël Aumont-Roinac</a>
+    <button class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Ouvrir le menu">
+      <span></span><span></span>
+    </button>
+    <nav aria-label="Navigation principale">
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#experiences">Expériences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
 
-<!-- ===================== -->
-<!-- PRÉSENTATION -->
-<!-- ===================== -->
-<section id="presentation">
-    <h2>Présentation</h2>
+<main id="main">
 
-    <p>
-        Je m'appelle <strong>Maël Aumont-Roinac</strong>, étudiant en
-        <strong>BTS SIO</strong> spécialité <strong>SLAM</strong>.
-    </p>
-
-    <p>
-        Passionné par le <strong>développement web</strong> je développe un profil polyvalent
-        et rigoureux.
-    </p>
-
-    <p>
-        Chaque projet est une opportunité de renforcer mes compétences techniques,
-        mon autonomie et mon esprit d’équipe.
-    </p>
-</section>
-
-<!-- ===================== -->
-<!-- COMPÉTENCES -->
-<!-- ===================== -->
-<section id="competences">
-    <h2>Compétences</h2>
-
-    <div class="competences-grid">
-        <div class="competence-card">
-            <h4>Développement Web</h4>
-            <p>HTML, CSS, JavaScript, TypeScript</p>
-        </div>
-
-        <div class="competence-card">
-            <h4>Programmation Orientée Objet</h4>
-            <p>Python, Java</p>
-        </div>
-
-        <div class="competence-card">
-            <h4>Gestion de projet</h4>
-            <p>Git / GitHub</p>
-        </div>
-
-        <div class="competence-card">
-            <h4>Systèmes Linux</h4>
-            <p>Administration & configuration</p>
-        </div>
-
-        <div class="competence-card">
-            <h4>Veille technologique</h4>
-            <p>Analyse et suivi des nouvelles technologies</p>
-        </div>
-
-        <div class="competence-card">
-            <h4>Refonte WordPress</h4>
-            <p>Création, personnalisation, optimisation et sécurité</p>
-        </div>
+  <!-- Hero -->
+  <section class="hero" id="top" data-nav="dark">
+    <div class="container hero-content">
+      <p class="eyebrow reveal">Développeur web · BTS SIO SLAM</p>
+      <h1 class="reveal">Maël Aumont&#8209;Roinac</h1>
+      <p class="hero-lead reveal">Je conçois des sites et des applications simples, rapides et bien construits.</p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary" href="#projets">Voir mes projets</a>
+        <a class="btn btn-ghost" href="CV.pdf" target="_blank" rel="noopener">Mon CV</a>
+      </div>
     </div>
-</section>
+    <a class="scroll-hint" href="#apropos" aria-label="Faire défiler vers la présentation"></a>
+  </section>
 
-<!-- ===================== -->
-<!-- PROJETS -->
-<!-- ===================== -->
-<section id="projets">
-    <h2>Projets</h2>
-
-    <div class="projets-grid">
-
-        <!-- PROJETS PRO -->
-        <div class="projets-category">
-            <h3>Projets Professionnels</h3>
-
-            <div class="projects-cards">
-                <article class="card card-link" data-link="projets/stage2.pdf">
-                    <h4>Projet WordPress</h4>
-                    <p>Création et refonte de site pour PME</p>
-                    <ul>
-                        <li>Installation et configuration de WordPress</li>
-                        <li>Personnalisation de thèmes responsive</li>
-                        <li>Optimisation SEO et performances</li>
-                        <li>Sécurisation, sauvegardes et mises à jour</li>
-                        <li>Gestion de base de données</li>
-                    </ul>
-                </article>
-
-                <article class="card card-link" data-link="projets/stage1.pdf">
-                    <h4>Développement de Bots d’Échange</h4>
-                    <p>Automatisation de transactions et placements clients</p>
-                    <ul>
-                        <li>Création de wrappers HTTP pour APIs</li>
-                        <li>Développement de bots transactionnels</li>
-                        <li>Sécurisation des données</li>
-                        <li>Optimisation des performances</li>
-                        <li>Documentation et maintenabilité</li>
-                    </ul>
-                </article>
-            </div>
-        </div>
-
-        <!-- PROJETS SCOLAIRES -->
-        <div class="projets-category">
-            <h3>Projets Scolaires</h3>
-
-            <div class="projects-cards">
-                <article class="card card-link" data-link="projets/projet2.pdf">
-                    <h4>Projet Netflix – Responsive Design</h4>
-                    <p>Reproduction de l’interface Netflix</p>
-                    <ul>
-                        <li>Design responsive multi-écrans</li>
-                        <li>Workflow collaboratif GitHub</li>
-                        <li>Flexbox & Grid</li>
-                        <li>Carrousels interactifs</li>
-                        <li>Recherche dynamique par filtres</li>
-                    </ul>
-                </article>
-
-                <article class="card card-link" data-link="projets/projet1.pdf">
-                    <h4>Jeu Monopoly – Python (POO)</h4>
-                    <p>Jeu complet avec architecture orientée objet</p>
-                    <ul>
-                        <li>Modélisation joueurs, propriétés et règles</li>
-                        <li>Logique métier complète</li>
-                        <li>Gestion des tours et interactions</li>
-                        <li>Code structuré et documenté</li>
-                        <li>Tests et validation</li>
-                    </ul>
-                </article>
-            </div>
-        </div>
-
+  <!-- À propos -->
+  <section class="section" id="apropos" data-nav="light">
+    <div class="container about">
+      <div class="about-text reveal">
+        <p class="kicker">À propos</p>
+        <p>Étudiant en <strong>BTS SIO, option SLAM</strong>, je me spécialise dans le <strong>développement web</strong> et la conception d'applications.</p>
+        <p>Rigoureux et autonome, je vois chaque projet comme l'occasion d'apprendre un outil de plus et de livrer un travail propre, <strong>pensé pour ceux qui l'utilisent</strong>.</p>
+      </div>
+      <ul class="facts reveal" aria-label="En bref">
+        <li><span>Formation</span><span>BTS SIO · option SLAM</span></li>
+        <li><span>Domaine</span><span>Développement web &amp; applicatif</span></li>
+        <li><span>Stages</span><span>Nitram Software · COELMO</span></li>
+        <li><span>Langues</span><span>Anglais · Espagnol</span></li>
+        <li><span>Permis</span><span>Permis B</span></li>
+      </ul>
     </div>
-</section>
+  </section>
 
-<!-- ===================== -->
-<!-- FOOTER -->
-<!-- ===================== -->
-<footer>
-    <p>© 2026 Maël Aumont</p>
+  <!-- Expériences -->
+  <section class="section section-alt" id="experiences" data-nav="light">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Expériences</p>
+        <h2>Deux stages,<br>deux façons de construire.</h2>
+        <p class="section-intro">Du logiciel métier en Ruby on Rails à la refonte de sites WordPress pour une entreprise industrielle.</p>
+      </div>
+
+      <div class="experiences">
+        <article class="xp reveal">
+          <div class="xp-meta">
+            <h3>Nitram Software</h3>
+            <p>Stage · Développement logiciel<br>Montélimar</p>
+          </div>
+          <div class="xp-body">
+            <p>Éditeur spécialisé dans la conception, le développement et la maintenance de logiciels.</p>
+            <ul class="ticks">
+              <li>Développement de bots d'échange qui passent des ordres automatiquement via l'API d'une plateforme</li>
+              <li>Conception de wrappers HTTP pour simplifier l'appel aux API</li>
+              <li>Participation à la refonte d'un logiciel de facturation</li>
+              <li>Environnement Ruby on Rails conteneurisé avec Docker</li>
+              <li>Visioconférences de suivi avec les clients</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies">
+              <li>Ruby</li><li>Ruby on Rails</li><li>Docker</li><li>API REST</li><li>HTTP</li>
+            </ul>
+            <a class="link-arrow" href="projets/stage1.pdf" target="_blank" rel="noopener">Voir la présentation</a>
+          </div>
+        </article>
+
+        <article class="xp reveal">
+          <div class="xp-meta">
+            <h3>COELMO</h3>
+            <p>Stage · Présence en ligne<br>Industrie du bobinage, depuis 1947</p>
+          </div>
+          <div class="xp-body">
+            <p>Refonte des sites web de l'entreprise et amélioration de leur visibilité sur les moteurs de recherche.</p>
+            <ul class="ticks">
+              <li>Refonte de deux sites WordPress : COELMO et CME</li>
+              <li>Personnalisation de thèmes responsive</li>
+              <li>Référencement naturel et suivi dans Google Search Console</li>
+              <li>Sécurisation, sauvegardes et mises à jour</li>
+              <li>Rendez-vous professionnels avec les prestataires informatiques</li>
+            </ul>
+            <ul class="tags" aria-label="Technologies">
+              <li>WordPress</li><li>SEO</li><li>Search Console</li><li>MySQL</li>
+            </ul>
+            <a class="link-arrow" href="projets/stage2.pdf" target="_blank" rel="noopener">Voir la présentation</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projets -->
+  <section class="section section-dark" id="projets" data-nav="dark">
+    <div class="container">
+      <div class="section-head center reveal">
+        <p class="kicker">Projets</p>
+        <h2>Des idées, du code,<br>un résultat.</h2>
+      </div>
+
+      <div class="projects">
+        <article class="project reveal">
+          <div class="project-visual visual-stream" aria-hidden="true">N</div>
+          <div class="project-body">
+            <p class="kicker">Projet scolaire · Web</p>
+            <h3>Netflux</h3>
+            <p>Plateforme de streaming dynamique en deux parties : un espace d'administration pour gérer films, genres, acteurs et réalisateurs, et un site utilisateur avec recherche et filtres par popularité, tendances ou nouveautés.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>HTML</li><li>CSS Grid &amp; Flexbox</li><li>JavaScript</li><li>Git &amp; GitHub</li>
+            </ul>
+            <a class="link-arrow" href="projets/projet2.pdf" target="_blank" rel="noopener">Voir la présentation</a>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-visual visual-game" aria-hidden="true"><span>class&nbsp;Jeu:</span></div>
+          <div class="project-body">
+            <p class="kicker">Projet scolaire · Python</p>
+            <h3>Jeu de plateau en POO</h3>
+            <p>Un Monopoly complet en Python orienté objet : achat et vente de terrains, hypothèques, maisons et hôtels, gestion des tours, avec une interface graphique Tkinter.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>Python</li><li>POO</li><li>Tkinter</li><li>Tests</li>
+            </ul>
+            <a class="link-arrow" href="projets/projet1.pdf" target="_blank" rel="noopener">Voir la présentation</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compétences -->
+  <section class="section" id="competences" data-nav="light">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Compétences</p>
+        <h2>Les outils que j'utilise.</h2>
+      </div>
+
+      <div class="skills reveal">
+        <div class="skill">
+          <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg>
+          <h3>Développement web</h3>
+          <p>HTML, CSS, JavaScript, TypeScript</p>
+        </div>
+        <div class="skill">
+          <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <h3>Programmation objet</h3>
+          <p>Python, Java</p>
+        </div>
+        <div class="skill">
+          <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18z"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/></svg>
+          <h3>WordPress &amp; SEO</h3>
+          <p>Création, refonte, optimisation et sécurité</p>
+        </div>
+        <div class="skill">
+          <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="8" r="2.5"/><path d="M6 8.5v7M18 10.5c0 4-6 3-11 6"/></svg>
+          <h3>Git &amp; gestion de projet</h3>
+          <p>Git, GitHub, travail en équipe</p>
+        </div>
+        <div class="skill">
+          <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M7 9l3 3-3 3M12.5 15H17"/></svg>
+          <h3>Linux &amp; Docker</h3>
+          <p>Administration, configuration, conteneurs</p>
+        </div>
+        <div class="skill">
+          <svg class="skill-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5M4 19h16"/><path d="M7 15l4-4 3 3 5-6"/></svg>
+          <h3>Veille technologique</h3>
+          <p>Suivi de l'écosystème TypeScript</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Parcours -->
+  <section class="section section-alt" id="parcours" data-nav="light">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="kicker">Parcours</p>
+        <h2>Formation.</h2>
+      </div>
+      <ol class="timeline reveal">
+        <li>
+          <time>2025 – 2027</time>
+          <div>
+            <h3>BTS Services Informatiques aux Organisations</h3>
+            <p>Option SLAM : solutions logicielles et applications métiers</p>
+          </div>
+        </li>
+        <li>
+          <time>2023 – 2024</time>
+          <div>
+            <h3>BUT Informatique</h3>
+            <p>Première année</p>
+          </div>
+        </li>
+        <li>
+          <time>2023</time>
+          <div>
+            <h3>Baccalauréat technologique STI2D</h3>
+            <p>Sciences et technologies de l'industrie et du développement durable</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Veille -->
+  <section class="section section-dark" id="veille" data-nav="dark">
+    <div class="container watch">
+      <div class="reveal">
+        <p class="kicker">Veille technologique</p>
+        <h2>TypeScript,<br>de près.</h2>
+        <p class="section-intro">Je suis l'évolution du langage et de son écosystème : nouvelles versions, compilateur natif en Go, frameworks et outils.</p>
+        <p><a class="link-arrow" href="veille.html">Lire toute la veille</a></p>
+      </div>
+      <ul class="watch-list reveal">
+        <li><time>Novembre 2025</time><strong>Angular 21 et les Signal Forms</strong></li>
+        <li><time>Octobre 2025</time><strong>TypeScript 7 Native Preview</strong></li>
+        <li><time>Septembre 2025</time><strong>Angular 20.2 et TypeScript 5.9</strong></li>
+        <li><time>Mars 2025</time><strong>Le compilateur TypeScript porté en Go</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact" data-nav="light">
+    <div class="container reveal">
+      <p class="kicker">Contact</p>
+      <h2>Travaillons ensemble.</h2>
+      <p class="section-intro">Stage, alternance ou projet : mes coordonnées sont dans mon CV.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="CV.pdf" download>Télécharger mon CV</a>
+        <a class="btn btn-ghost on-light" href="https://github.com/mael992" target="_blank" rel="noopener">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span>© <span id="year">2026</span> Maël Aumont-Roinac</span>
+    <span><a href="https://github.com/mael992" target="_blank" rel="noopener">GitHub</a> · <a href="CV.pdf" target="_blank" rel="noopener">CV</a> · <a href="veille.html">Veille</a></span>
+  </div>
 </footer>
 
 </body>
